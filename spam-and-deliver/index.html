@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spam &amp; Deliver – Online Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#/home">Spam <span>&amp;</span> Deliver</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    <nav id="nav">
+      <a href="#/home" data-route="home">Home</a>
+      <a href="#/services" data-route="services">Services</a>
+      <a href="#/book" data-route="book">Book Now</a>
+      <a href="#/my-bookings" data-route="my-bookings">My Bookings</a>
+      <a href="#/admin" data-route="admin" class="admin-link">Admin</a>
+    </nav>
+  </header>
+
+  <main id="app"><noscript><p class="empty">Please turn on JavaScript to use the booking system.</p></noscript></main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Spam &amp; Deliver · CSC 106 Software Engineering 1 project</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

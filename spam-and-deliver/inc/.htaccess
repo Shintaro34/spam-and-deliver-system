@@ -1,0 +1,2 @@
+# Apache 2.4: block direct web access to this folder
+Require all denied

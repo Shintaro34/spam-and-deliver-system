@@ -1,0 +1,4 @@
+inc/config.php
+*.log
+*.sqlite
+.DS_Store
