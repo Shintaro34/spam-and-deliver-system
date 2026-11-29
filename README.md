@@ -74,7 +74,7 @@ tools/              run_tests.php, tests_lib.php (requirements + test cases), SQ
 ## 8. Team
 Section ABJQ1, ABJI1 · Team: Steal an Hour of Our Time
 - Gomonay Christian M. – Wireframes and visual design; backend and server logic; Database structure;
-- Tagalogon Carl Jhon Arron D. – Wireframes and visual design; Management and client relations; frontend development
+- Tagalogon Carl Jhon Arron D. – Management and client relations; frontend development
 - Yu Angelou James M. – Database structure; testing and system documentation
 
 ## 9. Known limitations
