@@ -85,7 +85,12 @@ Section ABJQ1, ABJI1 · Team: Steal an Hour of Our Time
 - Payments, delivery, inventory purchasing, loyalty schemes and a mobile app are out of scope (see the Project Charter).
 
 ## 10. Final version
-Final commit ID: `<hash>`   Date: `<date>`
+Final commit ID: `<777ef4a>`   Date: `<11-29-2026>`
 
 ## Acknowledgements
-The first version of the code was drafted with AI assistance (Claude, by Anthropic) from the team's Project Charter and then reviewed by the team. Disclose and explain this according to the course policy and the signed ethics agreement.
+An AI assistant (Claude, by Anthropic) was used to help draft the first version of the
+code and documentation, based on our Project Charter and our requests. Our team
+reviewed the work, installed and tested it on XAMPP and MySQL, fixed problems,
+changed the menu and prices, set up the database, and uploaded it to GitHub.
+All members are responsible for the final project. This use of AI is disclosed
+according to the course policy and our signed ethics agreement.
