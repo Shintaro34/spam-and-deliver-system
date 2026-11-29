@@ -3,7 +3,7 @@
 ## 1. Overview
 Spam & Deliver is a web-based booking system for a small food-service business. Customers browse the services, see how many of each item are still in stock, pick an available date and time, and submit a reservation online. The owner and trusted staff log in to an admin area to manage bookings, stock and schedules. All data is stored in a **MySQL database**. It addresses the problem in our Project Charter: customers had to message the business to ask about availability and then wait for a reservation, which was slow and hard to manage.
 
-## 2. Features (implemented)
+## 2. Features 
 - Business information and offers (REQ-01)
 - Live stock status on every service: "N in stock", "Only N left", "Out of stock" (REQ-02)
 - Customer information form with validation (REQ-03)
