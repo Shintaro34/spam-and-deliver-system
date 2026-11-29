@@ -33,13 +33,13 @@ Spam & Deliver is a web-based booking system for a small food-service business. 
 1. Install **XAMPP** (https://www.apachefriends.org). Open the XAMPP Control Panel and press **Start** for both **Apache** and **MySQL**.
 2. Copy this whole project folder to `C:\xampp\htdocs\spam-and-deliver`.
 3. Configuration: the defaults match XAMPP (MySQL user `root`, empty password, database `spam_deliver`). If your MySQL password is different, open `inc/config.php` (created on first run from `inc/config.sample.php`) and change `db_user` / `db_pass`.
-4. In your browser open **http://localhost/spam-and-deliver/setup.php**. Enter the owner's name, a username and a password, then press **Create database and owner account**. This creates the database, all tables and the demo services. The page refuses to run again after that.
-5. Open **http://localhost/spam-and-deliver/** – the website is running. Log in from the **Admin** link with the owner account you just created.
+4. Open the setup page in your browser: type `http://localhost/spam-and-deliver/setup.php` in the address bar. If your Apache uses port 8080, type `http://localhost:8080/spam-and-deliver/setup.php` instead. (These addresses point to your own computer, so they do not work as clickable links on GitHub. Copy and paste them into your browser.) Enter the owner's name, a username and a password, then press **Create database and owner account**. This creates the database, all tables and the demo services. The page refuses to run again after that.
+5. Open `http://localhost/spam-and-deliver/` (or `http://localhost:8080/spam-and-deliver/` if Apache uses port 8080). The website is running. Log in from the **Admin** link with the owner account you just created.
 
-*Without Apache (alternative):* start MySQL in XAMPP, open a terminal in the project folder and run `C:\xampp\php\php.exe -S localhost:8000`, then open http://localhost:8000/setup.php.
+*Without Apache (alternative):* start MySQL in XAMPP, open a terminal in the project folder and run `C:\xampp\php\php.exe -S localhost:8000`, then open `http://localhost:8000/setup.php`.
 *Command-line setup (alternative):* `php setup.php <username> "<Full Name>" <password>`.
 
-To start again from nothing: in phpMyAdmin (http://localhost/phpmyadmin) drop the database `spam_deliver` and repeat step 4.
+To start again from nothing: in phpMyAdmin (`http://localhost/phpmyadmin`) drop the database `spam_deliver` and repeat step 4.
 
 ## 5. Sample accounts / test data
 | Role | How to sign in | Value |
